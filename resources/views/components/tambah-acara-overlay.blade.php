@@ -60,6 +60,7 @@
                     <option value="100m gaya kupu-kupu">100m Gaya Kupu-Kupu</option>
                     <option value="200m gaya kupu-kupu">200m Gaya Kupu-Kupu</option>
                     <option value="25m gaya punggung">25m Gaya Punggung</option>
+                    <option value="25m fins gaya punggung">25m Fins Gaya Punggung</option>
                     <option value="50m gaya punggung">50m Gaya Punggung</option>
                     <option value="100m gaya punggung">100m Gaya Punggung</option>
                     <option value="200m gaya punggung">200m Gaya Punggung</option>

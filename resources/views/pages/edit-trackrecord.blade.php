@@ -80,6 +80,7 @@
                             <option value="100m gaya kupu-kupu" {{ $record->nomor_lomba === "100m gaya kupu-kupu" ? "selected" : "" }}>100m Gaya Kupu-Kupu</option>
                             <option value="200m gaya kupu-kupu" {{ $record->nomor_lomba === "200m gaya kupu-kupu" ? "selected" : "" }}>200m Gaya Kupu-Kupu</option>
                             <option value="25m gaya punggung" {{ $record->nomor_lomba === "25m gaya punggung" ? "selected" : "" }}>25m Gaya Punggung</option>
+                            <option value="25m fins gaya punggung" {{ $record->nomor_lomba === "25m fins gaya punggung" ? "selected" : "" }}>25m Fins Gaya Punggung</option>
                             <option value="50m gaya punggung" {{ $record->nomor_lomba === "50m gaya punggung" ? "selected" : "" }}>50m Gaya Punggung</option>
                             <option value="100m gaya punggung" {{ $record->nomor_lomba === "100m gaya punggung" ? "selected" : "" }}>100m Gaya Punggung</option>
                             <option value="200m gaya punggung" {{ $record->nomor_lomba === "200m gaya punggung" ? "selected" : "" }}>200m Gaya Punggung</option>
