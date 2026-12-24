@@ -35,10 +35,10 @@
                     <option value="400m bifin">400m Bifin</option>
                     <option value="25m gaya bebas">25m Gaya Bebas</option>
                     <option value="25m papan gaya bebas">25m Papan Gaya Bebas</option>
-                    <option value="25m papan bebas">25m Papan Bebas</option>
+                    <option value="25m papan bebas fins">25m Papan Bebas Fins</option>
                     <option value="25m fins gaya bebas">25m Fins Gaya Bebas</option>
                     <option value="50m gaya bebas">50m Gaya Bebas</option>
-                    <option value="50m papan bebas">50m Papan Bebas</option>
+                    <option value="50m papan bebas fins">50m Papan Bebas Fins</option>
                     <option value="50m fins gaya bebas">50m Fins Gaya Bebas</option>
                     <option value="100m gaya bebas">100m Gaya Bebas</option>
                     <option value="200m gaya bebas">200m Gaya Bebas</option>
